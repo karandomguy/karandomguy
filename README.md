@@ -74,8 +74,3 @@ whoami:
 ### 🏆 Along the way
 
 🎓 Amazon ML Summer School 2023 (25k+ applicants) &nbsp;·&nbsp; 🧩 1400+ DSA problems solved &nbsp;·&nbsp; ⭐ 3-star on CodeChef (max 1645)
-
-<div align="center">
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karandomguy&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
-</div>
