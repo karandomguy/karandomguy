@@ -9,7 +9,6 @@
 <p>
   <a href="https://linkedin.com/in/karan-k-bhagat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:karanb1314@gmail.com"><img src="https://img.shields.io/badge/Email-22C55E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.codechef.com/users/karandom_guy"><img src="https://img.shields.io/badge/CodeChef-3★-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <img src="https://komarev.com/ghpvc/?username=karandomguy&style=flat-square&color=22C55E&label=profile+views" alt="Profile views" />
 </p>
 
