@@ -7,10 +7,13 @@
 </a>
 
 <p>
+  <a href="https://karandomguy.github.io"><img src="https://img.shields.io/badge/Portfolio-karandomguy.github.io-0a0e13?style=flat-square&logo=windowsterminal&logoColor=7ee787&labelColor=0a0e13&color=22C55E" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/karan-k-bhagat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:karanb1314@gmail.com"><img src="https://img.shields.io/badge/Email-22C55E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=karandomguy&style=flat-square&color=22C55E&label=profile+views" alt="Profile views" />
 </p>
+
+<sub>🖥️ <a href="https://karandomguy.github.io"><b>karandomguy.github.io</b></a> · a terminal you can type into, a pipeline you can break, and a cat that chases your cursor</sub>
 
 </div>
 
