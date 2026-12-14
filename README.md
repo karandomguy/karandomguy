@@ -9,7 +9,6 @@
 <p>
   <a href="https://linkedin.com/in/karan-k-bhagat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:karanb1314@gmail.com"><img src="https://img.shields.io/badge/Email-22C55E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.codechef.com/users/karandom_guy"><img src="https://img.shields.io/badge/CodeChef-3★-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <img src="https://komarev.com/ghpvc/?username=karandomguy&style=flat-square&color=22C55E&label=profile+views" alt="Profile views" />
 </p>
 
@@ -30,28 +29,6 @@ whoami:
 </p>
 
 **AI/LLM:** `LangGraph` `LangChain` `RAG` `pgvector` `Gemini (Vertex AI)` `Google ADK` `Groq` `OpenAI` &nbsp;·&nbsp; **Observability:** `Datadog`
-
-### 📈 Impact at work
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h2>40%</h2>
-      fewer upload failures<br/>
-      <sub>sync upload → event-driven <b>S3 + SQS</b> pipeline with idempotent writes and DLQs</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>45%</h2>
-      faster 300K-record jobs<br/>
-      <sub>traced with <b>Datadog</b> correlation IDs, moved to batched inserts with backpressure</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>30%</h2>
-      less manual triage<br/>
-      <sub><b>Fix Advisory</b>: LLM + hybrid RAG over 2 years of ServiceNow tickets</sub>
-    </td>
-  </tr>
-</table>
 
 ### 🚀 Featured builds
 
@@ -97,8 +74,3 @@ whoami:
 ### 🏆 Along the way
 
 🎓 Amazon ML Summer School 2023 (25k+ applicants) &nbsp;·&nbsp; 🧩 1400+ DSA problems solved &nbsp;·&nbsp; ⭐ 3-star on CodeChef (max 1645)
-
-<div align="center">
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karandomguy&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
-</div>
