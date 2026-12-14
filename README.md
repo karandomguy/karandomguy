@@ -30,28 +30,6 @@ whoami:
 
 **AI/LLM:** `LangGraph` `LangChain` `RAG` `pgvector` `Gemini (Vertex AI)` `Google ADK` `Groq` `OpenAI` &nbsp;·&nbsp; **Observability:** `Datadog`
 
-### 📈 Impact at work
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h2>40%</h2>
-      fewer upload failures<br/>
-      <sub>sync upload → event-driven <b>S3 + SQS</b> pipeline with idempotent writes and DLQs</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>45%</h2>
-      faster 300K-record jobs<br/>
-      <sub>traced with <b>Datadog</b> correlation IDs, moved to batched inserts with backpressure</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>30%</h2>
-      less manual triage<br/>
-      <sub><b>Fix Advisory</b>: LLM + hybrid RAG over 2 years of ServiceNow tickets</sub>
-    </td>
-  </tr>
-</table>
-
 ### 🚀 Featured builds
 
 <table>
